@@ -105,7 +105,7 @@ A supervised speech-enhancement workflow evaluated with perceptual quality and i
 ## Technical Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,linux,git,github,tensorflow,pytorch,sklearn" alt="Python, C, Linux, Git, GitHub, TensorFlow, PyTorch, and Scikit-Learn" />
+  <img src="https://skillicons.dev/icons?i=anaconda,python,c,linux,git,github,tensorflow,pytorch,sklearn" alt="Anaconda, Python, C, Linux, Git, GitHub, TensorFlow, PyTorch, Scikit-Learn" />
 </p>
 
 | Category | Tools and methods |
