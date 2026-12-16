@@ -1,7 +1,7 @@
 <!-- Profile banner: one visual element, followed by concise professional positioning. -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:102A43,100:2563EB&height=190&section=header&text=Muhammad%20Akmal%20Husain&fontSize=34&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Data%20%26%20AI%20%7C%20Machine%20Learning%20%7C%20Analytics%20%7C%20Scientific%20Computing&descAlignY=57&descSize=14"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:102A43,100:2563EB&height=190&section=header&text=Muhammad%20Akmal%20Husain&fontSize=34&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Data%20%7C%20AI%20%7C%20Machine%20Learning%20%7C%20Analytics%20%7C%20Scientific%20Computing&descAlignY=57&descSize=14"
     alt="Muhammad Akmal Husain — Data and AI, Machine Learning, Analytics, and Scientific Computing"
     width="100%"
   />
@@ -23,7 +23,6 @@
 </p>
 
 <p align="center">
-  <strong>Open to opportunities</strong><br />
   Data Science · Data Analytics · AI/ML Engineering · Python-focused Data Engineering · Applied Research
 </p>
 
@@ -106,7 +105,7 @@ A supervised speech-enhancement workflow evaluated with perceptual quality and i
 ## Technical Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,linux,git,github,pytorch" alt="Python, C, Linux, Git, GitHub, and PyTorch" />
+  <img src="https://skillicons.dev/icons?i=python,c,linux,git,github,tensorflow,pytorch,sklearn" alt="Python, C, Linux, Git, GitHub, TensorFlow, PyTorch, and Scikit-Learn" />
 </p>
 
 | Category | Tools and methods |
